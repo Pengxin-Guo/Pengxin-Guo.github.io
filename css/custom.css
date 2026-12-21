@@ -9,3 +9,184 @@
 .custom-textbox {
   width: 240px;
 }
+
+/* Sticky light top navigation bar */
+html {
+  scroll-behavior: smooth;
+}
+
+.menu-container {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.logo a {
+  color: #222;
+  font-size: 26px;
+}
+
+.menu-items a {
+  color: #444;
+  font-size: 16px;
+}
+
+.menu-items a:hover {
+  color: #005cbf;
+}
+
+/* Two-column layout with sticky left profile sidebar */
+.menu,
+.content {
+  max-width: 1160px;
+}
+
+.page-layout {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 28px 10px 24px 10px;
+  box-sizing: border-box;
+}
+
+.profile-sidebar {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 84px;
+  flex: 0 0 235px;
+  width: 235px;
+  margin-left: 20px;
+  box-sizing: border-box;
+}
+
+.profile-avatar {
+  display: block;
+  width: 165px;
+  height: 165px;
+  object-fit: cover;
+  object-position: center 12%;
+  border-radius: 50%;
+  padding: 4px;
+  border: 1px solid #e5e5e5;
+  box-sizing: border-box;
+  margin: 0 0 14px 0;
+}
+
+.profile-name {
+  font-size: 19px;
+  line-height: 1.3;
+  margin: 0 0 8px 0;
+}
+
+.profile-bio {
+  font-size: 14px;
+  line-height: 1.55;
+  color: #444;
+  margin: 0 0 12px 0;
+}
+
+.profile-links {
+  list-style: none;
+  margin: 0;
+  padding: 12px 0 0 0;
+  border-top: 1px solid #e5e5e5;
+}
+
+.profile-links li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0 0 7px 0;
+  color: #333;
+}
+
+.profile-links .profile-icon {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  color: #555;
+}
+
+.page-layout .content-table {
+  flex: 1;
+  min-width: 0;
+  width: auto;
+  padding: 0;
+}
+
+.page-layout section.main {
+  scroll-margin-top: 76px;
+}
+
+.page-layout .content-table h2.add-top-margin {
+  margin-top: 22px;
+}
+
+.page-layout #biography > .flex-row h2 {
+  margin-top: 0;
+}
+
+@media screen and (max-width: 820px) {
+  .page-layout {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    padding: 20px 10px;
+  }
+
+  .profile-sidebar {
+    position: static;
+    flex: none;
+    width: auto;
+    margin: 0 20px 8px 20px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e5e5e5;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .page-layout .content-table {
+    flex: none;
+    width: 100%;
+  }
+
+  .profile-avatar {
+    width: 115px;
+    height: 115px;
+    margin: 0;
+    flex-shrink: 0;
+  }
+
+  .profile-info {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .profile-links {
+    border-top: none;
+    padding-top: 4px;
+  }
+}
+
+@media screen and (max-width: 750px) {
+  .menu-items a {
+    border-top-color: #e5e5e5;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .profile-sidebar {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
