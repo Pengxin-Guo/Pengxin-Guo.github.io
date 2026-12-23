@@ -145,6 +145,10 @@ html {
   margin-top: 22px;
 }
 
+.page-layout .content-table ul {
+  padding-left: 14px;
+}
+
 .page-layout #biography > .flex-row h2 {
   margin-top: 0;
 }
