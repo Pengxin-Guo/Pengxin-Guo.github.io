@@ -10,6 +10,17 @@
   width: 240px;
 }
 
+/* Typography */
+html,
+body,
+h2,
+h3,
+.logo a,
+.menu-items a,
+.content {
+  font-family: "Times New Roman", Times, serif;
+}
+
 /* Sticky light top navigation bar */
 html {
   scroll-behavior: smooth;
@@ -44,6 +55,10 @@ html {
 .menu,
 .content {
   max-width: 1160px;
+}
+
+.content {
+  font-size: 15px;
 }
 
 .page-layout {
