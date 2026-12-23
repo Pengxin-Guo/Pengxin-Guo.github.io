@@ -149,6 +149,16 @@ html {
   padding-left: 14px;
 }
 
+#education > div > .flex-item > ul > li,
+#experience > div > .flex-item > ul > li {
+  margin-bottom: 8px;
+}
+
+#education > div > .flex-item > ul > li:last-child,
+#experience > div > .flex-item > ul > li:last-child {
+  margin-bottom: 0;
+}
+
 .page-layout #biography > .flex-row h2 {
   margin-top: 0;
 }
